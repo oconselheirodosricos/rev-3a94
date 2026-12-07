@@ -68,15 +68,15 @@ A leitura mostra a visão dos seis homens e do homem de linho. Ezequiel ouve a o
 @SECAO FAÇA SEU MELHOR NO MINISTÉRIO
 
 @PARTE 4. Iniciando conversas | 3 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 3, ponto 5
+@FONTE Ame as Pessoas — Faça Discípulos, lição 3, ponto 5
 @COMENTARIO
-A designação oficial é: DE CASA EM CASA. Use um vídeo do Kit de Ensino. A lição 3 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Bondade", e o ponto 5, "Seja prestativo.", diz: "Usando de bom senso, veja se você pode ajudar a pessoa de formas práticas. Atos de bondade podem abrir as portas para uma conversa." A apostila não indica um vídeo em especial: você escolhe um do Kit de Ensino.
+A designação oficial é: DE CASA EM CASA. Use um vídeo do Kit de Ensino. A lição 3 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Bondade", e o ponto 5, "Seja prestativo.", diz: "Usando de bom senso, veja se você pode ajudar a pessoa de formas práticas. Atos de bondade podem abrir as portas para uma conversa." A apostila não indica um vídeo em especial: você escolhe um do Kit de Ensino.
 @APLICAR O detalhe que faz funcionar: a bondade abre a conversa, e o vídeo vem depois. Exemplo de campo: o morador está descarregando compras do carro. Ofereça ajuda, converse um pouco e só depois pergunte se ele gostaria de ver um vídeo curto sobre um assunto que ele mencionou.
 
 @PARTE 5. Cultivando o interesse | 4 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 9, ponto 5
+@FONTE Ame as Pessoas — Faça Discípulos, lição 9, ponto 5
 @COMENTARIO
-A designação oficial é: DE CASA EM CASA. Use um vídeo para responder a uma pergunta do morador e depois converse sobre o vídeo. A lição 9 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Empatia", e o ponto 5, "Use informações que se encaixem nas necessidades da pessoa.", diz: "Assim que possível, mostre como o estudo da Bíblia pode responder às perguntas dela e ajudá-la a ter uma vida melhor."
+A designação oficial é: DE CASA EM CASA. Use um vídeo para responder a uma pergunta do morador e depois converse sobre o vídeo. A lição 9 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Empatia", e o ponto 5, "Use informações que se encaixem nas necessidades da pessoa.", diz: "Assim que possível, mostre como o estudo da Bíblia pode responder às perguntas dela e ajudá-la a ter uma vida melhor."
 @APLICAR O detalhe que faz funcionar: o vídeo tem que responder à pergunta que o morador fez, e não a outra. Exemplo de campo: o morador pergunta por que Deus permite o sofrimento. Escute a pergunta inteira, escolha um vídeo que trate disso e, depois de mostrá-lo, pergunte o que ele achou.
 
 @PARTE 6. Explicando suas crenças | 5 min | demonstração
@@ -113,7 +113,7 @@ O vídeo ([endereço oficial](https://www.jw.org/open?lank=pub-jwb-115_7_VIDEO&w
 @RESPOSTA Três passos pra montar o seu comentário. Primeiro, diga o nome do vídeo. Segundo, diga o que ele mostrou e que parte tocou você. Terceiro, diga como ele ajudou a sua família, por exemplo num momento de adoração em família. Um exemplo desta semana é a música para crianças "Davi é um exemplo para os jovens", que o capítulo do estudo de congregação indica pra ver o que fez de Davi um homem corajoso.
 @PERGUNTA De que maneiras podemos usar os vídeos no nosso ministério, e como nos preparar para usá-los?
 @CAMPO Sua resposta
-@RESPOSTA A programação desta semana mostra três maneiras: pra começar uma conversa com um vídeo do Kit de Ensino, pra responder a uma pergunta do morador e pra ajudar um parente a entender a criação. Pra nos preparar, vale seguir duas orientações das lições: escolher um vídeo que se encaixe nas necessidades da pessoa, e orar e se preparar bem. A lição 9 de Ame as Pessoas: Faça Discípulos diz: "Use informações que se encaixem nas necessidades da pessoa." E a lição 2 de Melhore Sua Leitura e Seu Ensino diz: "Ore e se prepare bem."
+@RESPOSTA A programação desta semana mostra três maneiras: pra começar uma conversa com um vídeo do Kit de Ensino, pra responder a uma pergunta do morador e pra ajudar um parente a entender a criação. Pra nos preparar, vale seguir duas orientações das lições: escolher um vídeo que se encaixe nas necessidades da pessoa, e orar e se preparar bem. A lição 9 de [Ame as Pessoas — Faça Discípulos](https://www.jw.org/pt/biblioteca/brochuras/ame-pessoas-faca-discipulos/) diz: "Use informações que se encaixem nas necessidades da pessoa." E a lição 2 de Melhore Sua Leitura e Seu Ensino diz: "Ore e se prepare bem."
 @APLICAR Como aplicar? A apostila liga o ensino à nossa salvação e à de quem escuta. Escolha um vídeo que você poderia usar esta semana e pense em quem poderia vê-lo: um vizinho, um colega, um parente. Depois ore pedindo ajuda pra falar do seu jeito.
 @IMAGEM https://cms-imgp.jw-cdn.org/img/p/202026409/univ/art/202026409_univ_cnt_2_lg.jpg | Conjunto de imagens de vários tipos de vídeos produzidos pela organização ao longo dos anos. |
 Comentando a imagem: é um conjunto de imagens de vários tipos de vídeos produzidos pela organização ao longo dos anos, e a fonte publica a imagem sem legenda. O detalhe que importa é a variedade de vídeos no mesmo conjunto. A lição prática é que o povo de Jeová usa filmes e vídeos pra ensinar há mais de cem anos, e esses vídeos podem nos ajudar a prestar atenção a nós mesmos e ao nosso ensino.

@@ -69,21 +69,21 @@ A leitura mostra o que Jeová fez Ezequiel ver no templo. Ezequiel é levado à 
 @SECAO FAÇA SEU MELHOR NO MINISTÉRIO
 
 @PARTE 4. Iniciando conversas | 3 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 1, ponto 4
+@FONTE Ame as Pessoas — Faça Discípulos, lição 1, ponto 4
 @COMENTARIO
-A designação oficial é: DE CASA EM CASA. A lição 1 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Interesse pelas pessoas", e o ponto 4, "Seja observador.", traz perguntas pra você se fazer: "O que a pessoa está fazendo no momento? No que ela deve estar pensando?" e "O que a roupa, a aparência ou a casa da pessoa revelam sobre suas crenças e sua cultura?" E também: "Será que esse é um bom momento para conversar com a pessoa?"
+A designação oficial é: DE CASA EM CASA. A lição 1 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Interesse pelas pessoas", e o ponto 4, "Seja observador.", traz perguntas pra você se fazer: "O que a pessoa está fazendo no momento? No que ela deve estar pensando?" e "O que a roupa, a aparência ou a casa da pessoa revelam sobre suas crenças e sua cultura?" E também: "Será que esse é um bom momento para conversar com a pessoa?"
 @APLICAR O detalhe que faz funcionar: observar antes de falar. Exemplo de campo: ao chegar, você vê que o morador está cuidando das plantas na frente da casa. Em vez de abrir com um discurso, comente sobre o que viu, pergunte se é um bom momento e, só depois, apresente uma ideia da Bíblia. Se ele disser que está ocupado, pergunte se pode voltar em outro dia.
 
 @PARTE 5. Cultivando o interesse | 4 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 9, ponto 3
+@FONTE Ame as Pessoas — Faça Discípulos, lição 9, ponto 3
 @COMENTARIO
-A designação oficial é: DE CASA EM CASA. Você não encontra a pessoa com quem falou da última vez. Fale com alguém da família dela. A lição 9 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Empatia", e o ponto 3, "Escute com atenção.", diz: "Deixe que a pessoa se expresse. Não a interrompa nem ignore seus sentimentos, preocupações ou objeções. Quando você presta atenção, a pessoa percebe que você se importa com o que ela pensa." O texto do ponto fala de escutar a pessoa interessada; na cena, o princípio vale pra quem atende no lugar dela.
+A designação oficial é: DE CASA EM CASA. Você não encontra a pessoa com quem falou da última vez. Fale com alguém da família dela. A lição 9 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Empatia", e o ponto 3, "Escute com atenção.", diz: "Deixe que a pessoa se expresse. Não a interrompa nem ignore seus sentimentos, preocupações ou objeções. Quando você presta atenção, a pessoa percebe que você se importa com o que ela pensa." O texto do ponto fala de escutar a pessoa interessada; na cena, o princípio vale pra quem atende no lugar dela.
 @APLICAR O detalhe que faz funcionar: mostrar interesse pelo familiar sem pressa de falar da mensagem. Exemplo de campo: quem atende é a filha da moradora. Pergunte com gentileza como a mãe está, deixe a filha falar de qualquer preocupação sem interromper e combine de voltar.
 
 @PARTE 6. Fazendo discípulos | 5 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 12, ponto 3
+@FONTE Ame as Pessoas — Faça Discípulos, lição 12, ponto 3
 @COMENTARIO
-A designação oficial é: Ajude seu estudante a se preparar para dar testemunho a um parente. A lição 12 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Franqueza", e o ponto 3, "Ajude seu estudante a estabelecer e alcançar alvos.", diz: "Ajude seu estudante a identificar que passos ele precisa dar para alcançar alvos de curto e longo prazo." E manda: "Sempre elogie seu estudante pelo progresso que ele faz." O texto do ponto não menciona testemunho a parente; ele dá o princípio que vale pra cena: ajudar o estudante a ter um alvo e a dar os passos pra alcançá-lo.
+A designação oficial é: Ajude seu estudante a se preparar para dar testemunho a um parente. A lição 12 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Franqueza", e o ponto 3, "Ajude seu estudante a estabelecer e alcançar alvos.", diz: "Ajude seu estudante a identificar que passos ele precisa dar para alcançar alvos de curto e longo prazo." E manda: "Sempre elogie seu estudante pelo progresso que ele faz." O texto do ponto não menciona testemunho a parente; ele dá o princípio que vale pra cena: ajudar o estudante a ter um alvo e a dar os passos pra alcançá-lo.
 @APLICAR O detalhe que faz funcionar: transformar o testemunho ao parente num alvo pequeno, com passos claros. Exemplo de campo: combine com o estudante qual parente ele quer procurar, qual assunto da Bíblia ele já entende bem e que pergunta ele pode fazer ao parente. Ensaiem juntos uma vez e elogie o esforço dele.
 
 @SECAO NOSSA VIDA CRISTÃ

@@ -69,21 +69,21 @@ A leitura começa depois dos sete dias, com a palavra de Jeová: Ezequiel foi de
 @SECAO FAÇA SEU MELHOR NO MINISTÉRIO
 
 @PARTE 4. Iniciando conversas | 3 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 1, ponto 5; apêndice A
+@FONTE Ame as Pessoas — Faça Discípulos, lição 1, ponto 5; apêndice A
 @COMENTARIO
-A designação oficial é: DE CASA EM CASA. Fale sobre uma verdade da Bíblia. Talvez você possa usar uma das que estão no apêndice A da brochura Ame as Pessoas: Faça Discípulos. A lição 1 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Interesse pelas pessoas", e o ponto 5, "Escute.", diz: "Não fale demais." e "Incentive a pessoa a se expressar. Quando for apropriado, faça perguntas." O apêndice A, "Verdades que amamos ensinar", explica o objetivo: "Só o fato de você compartilhar uma verdade simples da Bíblia pode plantar uma semente no coração de uma pessoa, e Deus pode fazer essa semente crescer!"
+A designação oficial é: DE CASA EM CASA. Fale sobre uma verdade da Bíblia. Talvez você possa usar uma das que estão no apêndice A da brochura [Ame as Pessoas — Faça Discípulos](https://www.jw.org/pt/biblioteca/brochuras/ame-pessoas-faca-discipulos/). A lição 1 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Interesse pelas pessoas", e o ponto 5, "Escute.", diz: "Não fale demais." e "Incentive a pessoa a se expressar. Quando for apropriado, faça perguntas." O apêndice A, "Verdades que amamos ensinar", explica o objetivo: "Só o fato de você compartilhar uma verdade simples da Bíblia pode plantar uma semente no coração de uma pessoa, e Deus pode fazer essa semente crescer!"
 @APLICAR O detalhe que faz funcionar: escolher a verdade do apêndice A que combina com o que o morador acabou de dizer, e depois escutar. Exemplo de campo: o morador comenta que anda preocupado com o futuro dos filhos. Você escolhe a verdade da parte "Futuro" do apêndice, apresenta em uma frase e faz uma pergunta pra ele dizer o que pensa.
 
 @PARTE 5. Iniciando conversas | 4 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 4, ponto 4
+@FONTE Ame as Pessoas — Faça Discípulos, lição 4, ponto 4
 @COMENTARIO
-A designação oficial é: TESTEMUNHO PÚBLICO. A pessoa ouviu dizer que as Testemunhas de Jeová são uma seita. A lição 4 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Humildade", e o ponto 4, "Deixe claro que aquilo que você ensina vem da Bíblia.", diz: "A Palavra de Deus traz pensamentos que podem tocar o coração das pessoas. Quando usamos a Bíblia, ajudamos a pessoa a ter a base correta para desenvolver sua fé."
+A designação oficial é: TESTEMUNHO PÚBLICO. A pessoa ouviu dizer que as Testemunhas de Jeová são uma seita. A lição 4 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Humildade", e o ponto 4, "Deixe claro que aquilo que você ensina vem da Bíblia.", diz: "A Palavra de Deus traz pensamentos que podem tocar o coração das pessoas. Quando usamos a Bíblia, ajudamos a pessoa a ter a base correta para desenvolver sua fé."
 @APLICAR O detalhe que faz funcionar: manter a calma e abrir a Bíblia. Exemplo de campo: a pessoa diz que ouviu falar que somos uma seita. Em vez de discutir, agradeça por ela ter dito isso com franqueza e pergunte se pode mostrar de onde vem o que a gente ensina. A lição pede: "Mantenha a calma. Não insista em provar que está certo. Não queremos discutir."
 
 @PARTE 6. Fazendo discípulos | 5 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 12, ponto 4
+@FONTE Ame as Pessoas — Faça Discípulos, lição 12, ponto 4
 @COMENTARIO
-A designação oficial é: Fale com seu estudante sobre limpeza. A lição 12 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Franqueza", e o ponto 4, "Identifique o que pode estar impedindo seu estudante de fazer progresso e tente ajudá-lo a vencer esses desafios.", sugere: "O que pode estar impedindo meu estudante de progredir até o batismo?" e "O que eu posso fazer para ajudá-lo?" O texto do ponto não menciona limpeza; ele dá o princípio que vale pra cena: falar com franqueza e amor sobre o que atrapalha o progresso. O ponto 5, "Encerre estudos que não progridem.", trata do que fazer quando não há progresso.
+A designação oficial é: Fale com seu estudante sobre limpeza. A lição 12 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Franqueza", e o ponto 4, "Identifique o que pode estar impedindo seu estudante de fazer progresso e tente ajudá-lo a vencer esses desafios.", sugere: "O que pode estar impedindo meu estudante de progredir até o batismo?" e "O que eu posso fazer para ajudá-lo?" O texto do ponto não menciona limpeza; ele dá o princípio que vale pra cena: falar com franqueza e amor sobre o que atrapalha o progresso. O ponto 5, "Encerre estudos que não progridem.", trata do que fazer quando não há progresso.
 @APLICAR O detalhe que faz funcionar: primeiro se perguntar, depois falar. Exemplo de campo: antes do estudo, pense com calma no que pode estar atrapalhando o estudante e em como tocar no assunto com bondade. Na hora, comece elogiando o progresso dele, porque a lição manda: "Sempre elogie seu estudante pelo progresso que ele faz."
 
 @SECAO NOSSA VIDA CRISTÃ
@@ -95,7 +95,7 @@ A designação oficial é: Fale com seu estudante sobre limpeza. A lição 12 de
 Nota honesta: a apostila não traz texto pré-escrito pra esta parte; ela é preenchida localmente pelo corpo de anciãos de cada congregação, com anúncios e assuntos específicos daquela congregação naquela semana. A busca no HTML bruto da apostila desta semana, na seção da Parte 7, não trouxe nenhum parágrafo de conteúdo pré-escrito.
 
 @PARTE 8. Estudo bíblico de congregação | 30 min | estudo de livro
-@FONTE Ande Corajosamente com Deus, capítulo 20; referências das perguntas de Analise mais a fundo: A Sentinela de 15 de janeiro de 2005, Perguntas dos Leitores, páginas 30-31 (pergunta 1); A Sentinela de 15 de outubro de 2004, página 15, parágrafos 7-8 (pergunta 2); A Sentinela de 15 de março de 2005, Sansão triunfou na força de Jeová, página 28, parágrafo 3 (pergunta 3); Estudo Perspicaz das Escrituras, verbete Sansão, parágrafo 10 (pergunta 4)
+@FONTE Ande Corajosamente com Deus, capítulo 20; referências das perguntas de Analise mais a fundo: A Sentinela de 15 de janeiro de 2005, Perguntas dos Leitores, páginas 30-31 (pergunta 1); A Sentinela de 15 de outubro de 2004, página 15, parágrafos 7-8 (pergunta 2); A Sentinela de 15 de março de 2005, Sansão triunfou na força de Jeová!, página 28, parágrafo 3 (pergunta 3); Estudo Perspicaz das Escrituras, verbete Sansão, parágrafo 10 (pergunta 4)
 @COMENTARIO
 Continua o estudo do livro [*Ande Corajosamente com Deus*](https://www.jw.org/finder?wtlocale=T&pub=wcg), agora no capítulo 20, sobre Sansão. O fio que liga este capítulo à semana é a força que vem de Jeová: na Parte 1, “Fiz a sua testa igual a um diamante, mais dura do que uma pedra” (Ezequiel 3:9); no capítulo, Sansão ora: “fortalece-me só mais esta vez” (Juízes 16:28). O título do capítulo resume: "Ele foi corajoso mesmo quando estava fraco".
 @HISTORIA Sansão — Ele foi corajoso mesmo quando estava fraco

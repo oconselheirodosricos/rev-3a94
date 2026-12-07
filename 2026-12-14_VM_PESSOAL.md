@@ -78,27 +78,27 @@ A leitura reúne a palavra de Jeová a Ezequiel sobre os montes de Israel: Jeov�
 @SECAO FAÇA SEU MELHOR NO MINISTÉRIO
 
 @PARTE 4. Iniciando conversas | 3 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 4, ponto 5
+@FONTE Ame as Pessoas — Faça Discípulos, lição 4, ponto 5
 @COMENTARIO
-A designação oficial é: TESTEMUNHO PÚBLICO. A pessoa quer discutir com você. A lição 4 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Humildade", e o ponto 5, "Mantenha a calma.", diz: "Não insista em provar que está certo. Não queremos discutir. Mostre humildade, continue calmo e saiba a hora de ir embora." E completa: "Se você falar com brandura, talvez deixe as portas abertas para uma boa conversa em outra ocasião."
+A designação oficial é: TESTEMUNHO PÚBLICO. A pessoa quer discutir com você. A lição 4 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Humildade", e o ponto 5, "Mantenha a calma.", diz: "Não insista em provar que está certo. Não queremos discutir. Mostre humildade, continue calmo e saiba a hora de ir embora." E completa: "Se você falar com brandura, talvez deixe as portas abertas para uma boa conversa em outra ocasião."
 @APLICAR O detalhe que faz funcionar: baixar o tom em vez de rebater. Exemplo de campo: a pessoa levanta a voz e quer discutir. Agradeça por ela ter dito o que pensa, diga que respeita a opinião dela e, se ela continuar irritada, despeça-se com educação. Assim você segue o que a lição pede: "saiba a hora de ir embora."
 @COMPLEMENTAR O ponto 3 da lição lembra como falar: "Não fale com ar de superioridade. Não dê a impressão de que você sabe tudo e a outra pessoa não sabe nada. Fale com ela de modo respeitoso." Com alguém que quer discutir, o respeito pesa mais que o argumento.
 @COMPLEMENTAR O ponto 2 resume o resultado: "Nossa mensagem fica mais atraente quando falamos de forma humilde e respeitosa." Mesmo que a conversa termine rápido, a boa impressão pode abrir caminho pra outra.
 @COMPLEMENTAR A lição indica dois textos pra esse ponto. Um deles, Provérbios 17:14, diz: “Retire-se antes de estourar a discussão.” O outro, Tito 3:2, pede que os cristãos “sejam razoáveis, demonstrando toda brandura para com todos os homens”.
 
 @PARTE 5. Cultivando o interesse | 4 min | demonstração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 9, ponto 4
+@FONTE Ame as Pessoas — Faça Discípulos, lição 9, ponto 4
 @COMENTARIO
-A designação oficial é: DE CASA EM CASA. Ofereça uma revista que fale sobre o assunto que vocês conversaram da última vez. A lição 9 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Empatia", e o ponto 4, "Pense na pessoa interessada.", diz: "Lembrando das conversas que teve com ela, pergunte-se: ‘Por que ela precisa ouvir as boas novas?’ ‘Como o estudo da Bíblia pode melhorar a vida dela agora e no futuro?’" O texto do ponto não fala de revista; ele dá o princípio que vale pra cena: pensar na pessoa e no que ela precisa ouvir.
+A designação oficial é: DE CASA EM CASA. Ofereça uma revista que fale sobre o assunto que vocês conversaram da última vez. A lição 9 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Empatia", e o ponto 4, "Pense na pessoa interessada.", diz: "Lembrando das conversas que teve com ela, pergunte-se: ‘Por que ela precisa ouvir as boas novas?’ ‘Como o estudo da Bíblia pode melhorar a vida dela agora e no futuro?’" O texto do ponto não fala de revista; ele dá o princípio que vale pra cena: pensar na pessoa e no que ela precisa ouvir.
 @APLICAR O detalhe que faz funcionar: escolher a revista pensando no que a pessoa disse na última conversa. Exemplo de campo: da outra vez, o morador comentou que andava preocupado com a saúde da família. Você lembra disso, escolhe a revista que fala desse assunto e diz por que pensou nela. Assim a oferta mostra que você escutou.
 @COMPLEMENTAR O ponto 5 da lição dá a regra prática: "Use informações que se encaixem nas necessidades da pessoa." E acrescenta: "Assim que possível, mostre como o estudo da Bíblia pode responder às perguntas dela e ajudá-la a ter uma vida melhor."
 @COMPLEMENTAR O ponto 3 lembra do que vem antes: "Escute com atenção. Deixe que a pessoa se expresse." E explica o efeito: "Quando você presta atenção, a pessoa percebe que você se importa com o que ela pensa."
 @COMPLEMENTAR O ponto 2 resume a lição: "Quando temos empatia, nos importamos com as pessoas, não apenas com nossa mensagem." O princípio da lição vem de Romanos 12:15: “Alegrem-se com os que se alegram; chorem com os que choram.”
 
 @PARTE 6. O que você diria? | 5 min | consideração
-@FONTE Ame as Pessoas: Faça Discípulos, lição 1, ponto 4b; apêndice A
+@FONTE Ame as Pessoas — Faça Discípulos, lição 1, ponto 4b; apêndice A
 @COMENTARIO
-A designação oficial é: Consideração. DE CASA EM CASA. Faça um resumo da lmd lição 1 ponto 4b. Mostre a imagem. Depois, pergunte. O resumo: a lição 1 de [*Ame as Pessoas: Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Interesse pelas pessoas", e o ponto 4, "Seja observador.", pede que a gente se pergunte: "O que a roupa, a aparência ou a casa da pessoa revelam sobre suas crenças e sua cultura?" Esse é o item 4b. A imagem da apostila mostra "Uma casa com um jardim muito bem cuidado."
+A designação oficial é: Consideração. DE CASA EM CASA. Faça um resumo da lmd lição 1 ponto 4b. Mostre a imagem. Depois, pergunte. O resumo: a lição 1 de [*Ame as Pessoas — Faça Discípulos*](https://www.jw.org/finder?wtlocale=T&pub=lmd) se chama "Interesse pelas pessoas", e o ponto 4, "Seja observador.", pede que a gente se pergunte: "O que a roupa, a aparência ou a casa da pessoa revelam sobre suas crenças e sua cultura?" Esse é o item 4b. A imagem da apostila mostra "Uma casa com um jardim muito bem cuidado."
 @PERGUNTA De acordo com o que você está vendo, o que você diria para começar uma conversa?
 @CAMPO Sua resposta
 @RESPOSTA Eu começaria elogiando o jardim, que a imagem mostra muito bem cuidado. Pra ficar natural, dá pra dizer: "Que jardim bonito! O senhor mesmo cuida dele?" e depois escutar a resposta. A lição 1 ensina por que isso funciona: "É mais provável que a conversa seja boa se puxarmos um assunto que interessa à outra pessoa." E o ponto 5 manda: "Não fale demais."
