@@ -159,7 +159,7 @@ Resposta: Os primeiros cristãos compartilhavam o que tinham com quem precisava,
 
 ```
 O que a pergunta quer dizer: Como o amor dos primeiros cristãos aparece hoje no povo de Jeová.
-O que o texto nos mostra: Mostramos amor até por quem não serve a Jeová, por meio da pregação. Contribuímos financeiramente sem que ninguém peça ou force, e sem dízimo. Quando há necessidade, ajudamos os irmãos em sentido material, emocional e espiritual, seguindo Paulo: “consolem os que estão deprimidos, amparem os fracos, sejam pacientes com todos” (1 Tessalonicenses 5:14). A nota "a" do artigo diz: "Por exemplo, veja o artigo “Ajuda humanitária em 2023: ‘Vemos de perto o amor de Jeová’” no jw.org."
+O que o texto nos mostra: Mostramos amor até por quem não serve a Jeová, por meio da pregação. Contribuímos financeiramente sem que ninguém peça ou force, e sem dízimo. Quando há necessidade, ajudamos os irmãos em sentido material, emocional e espiritual, seguindo Paulo: “consolem os que estão deprimidos, amparem os fracos, sejam pacientes com todos” (1 Tessalonicenses 5:14). A nota "a" do artigo diz: "Por exemplo, veja o artigo “[Ajuda humanitária em 2023 — ‘Vemos de perto o amor de Jeová’](https://www.jw.org/pt/biblioteca/series/como-seus-donativos-sao-usados/Ajuda-humanit%C3%A1ria-em-2023-Vemos-de-perto-o-amor-de-Jeov%C3%A1/)” no jw.org."
 Como aplicar na nossa vida: As imagens mostram três cenas: pregar, contribuir e ajudar um irmão. Qual delas combina com o que você pode fazer esta semana?
 Resposta: Mostramos amor pelo próximo por meio da pregação, apoiamos a obra com contribuições voluntárias, sem pressão e sem dízimo, e ajudamos nossos irmãos em sentido material, emocional e espiritual quando surge uma necessidade.
 ```

@@ -11,7 +11,7 @@
 
 @ABERTURA Preparando a Mente e o Coração
 @ISCA Daniel estava longe de casa, sem a família por perto, e mesmo assim não ficou sozinho. O estudo desta semana mostra quem esteve ao lado dele, e quem esteve ao lado dele quando ninguém mais podia. Pense em um amigo que já te ajudou a continuar firme: o que ele fez que você nunca esqueceu?
-@RESUMO Este estudo é sobre amizades que nos ajudam a continuar leais a Jeová. Primeiro, vemos o ponto de vista do mundo sobre amigos, que Jesus escolheu amigos fiéis e que o exemplo de Daniel nos ajuda a ver como amigos verdadeiros nos ajudam (parágrafos 1-3). Primeiro, vemos quem ajudou Daniel a escolher servir a Jeová e como os pais e outros podem ajudar os jovens hoje (parágrafos 4-8). Depois, vemos como Daniel e seus três amigos se ajudaram a resistir às tentações (parágrafos 9-12) e a lidar com um desafio que parecia impossível (parágrafos 13-15). Em seguida, vemos que Jeová é o amigo que sempre pode ajudar, mesmo quando não há mais ninguém por perto (parágrafos 16-18). Por fim, vemos por que precisamos de amigos de verdade hoje e o que procurar neles (parágrafos 19-20). Pra estudar bem, ao ler cada seção pergunte-se: que tipo de amigo eu sou, e que tipo de amigo eu tenho?
+@RESUMO Este estudo é sobre amizades que nos ajudam a continuar leais a Jeová. Primeiro, vemos o ponto de vista do mundo sobre amigos, que Jesus escolheu amigos fiéis e que o exemplo de Daniel nos ajuda a ver como amigos verdadeiros nos ajudam (parágrafos 1-3). Depois, vemos quem ajudou Daniel a escolher servir a Jeová e como os pais e outros podem ajudar os jovens hoje (parágrafos 4-8). Depois, vemos como Daniel e seus três amigos se ajudaram a resistir às tentações (parágrafos 9-12) e a lidar com um desafio que parecia impossível (parágrafos 13-15). Em seguida, vemos que Jeová é o amigo que sempre pode ajudar, mesmo quando não há mais ninguém por perto (parágrafos 16-18). Por fim, vemos por que precisamos de amigos de verdade hoje e o que procurar neles (parágrafos 19-20). Pra estudar bem, ao ler cada seção pergunte-se: que tipo de amigo eu sou, e que tipo de amigo eu tenho?
 @ENTENDENDO Entendendo o Estudo desta Semana
 - O que este artigo está tratando | Como amigos verdadeiros nos ajudam a escolher servir a Jeová, a resistir às tentações e a lidar com desafios que parecem impossíveis, e como Jeová é o amigo que sempre vai estar ao nosso lado (parágrafos 1 a 20).
 - O que aprendo sobre Jeová neste estudo | Que ele quer que a gente escolha amigos que nos ajudem a continuar leais, que ouve orações e que é o "Amigo mais poderoso que qualquer pessoa poderia ter", que nunca vai nos abandonar.
@@ -79,7 +79,7 @@ O que vemos aqui: Daniel cresceu num tempo difícil e longe de casa, e quem o aj
 @CAMPO Sua resposta
 
 ```
-Resposta: Daniel cresceu num período muito difícil para o povo de Deus, porque muitos israelitas em Judá já não serviam mais a Jeová. Por causa disso, no ano 620 a.C., Jeová permitiu que o rei Nabucodonosor conquistasse Judá (Daniel 1:2). Daniel provavelmente era adolescente. Uns três anos depois, foi levado a Babilônia para ser treinado para servir ao rei (Daniel 1:3-6). Agora o jovem Daniel estava longe de casa e separado da família.
+Resposta: Daniel cresceu num período muito difícil para o povo de Deus, porque muitos israelitas em Judá já não serviam mais a Jeová. Por causa disso, no ano 620 antes de Cristo, Jeová permitiu que o rei Nabucodonosor conquistasse Judá (Daniel 1:2). Daniel provavelmente era adolescente. Uns três anos depois, foi levado a Babilônia para ser treinado para servir ao rei (Daniel 1:3-6). Agora o jovem Daniel estava longe de casa e separado da família.
 
 Complementar 1: Note a palavra "provavelmente": o parágrafo não afirma a idade exata de Daniel, só que ele provavelmente era um adolescente. É bom comentar assim, sem passar da fonte.
 
@@ -92,7 +92,7 @@ Pra Laurinha: Longe de casa.
 @CAMPO Sua resposta
 
 ```
-Resposta: Provavelmente foram os pais dele. A Bíblia diz que Daniel “decidiu no coração” seguir as leis de Deus (Daniel 1:8). O nome Daniel quer dizer meu juiz é Deus, e talvez os pais tenham dado esse nome porque esperavam que ele fosse um servo de Jeová (Deuteronômio 6:6, 7). Também deve ter aprendido com o exemplo do profeta Jeremias, que foi designado por Jeová em 647 a.C. (Jeremias 1:2) e levava a mensagem de Jeová ao rei e a outras famílias importantes de Judá, o que pode ter incluído a família de Daniel (Jeremias 1:17, 18; Daniel 1:3, 6).
+Resposta: Provavelmente foram os pais dele. A Bíblia diz que Daniel “decidiu no coração” seguir as leis de Deus (Daniel 1:8). O nome Daniel quer dizer meu juiz é Deus, e talvez os pais tenham dado esse nome porque esperavam que ele fosse um servo de Jeová (Deuteronômio 6:6, 7). Também deve ter aprendido com o exemplo do profeta Jeremias, que foi designado por Jeová em 647 antes de Cristo (Jeremias 1:2) e levava a mensagem de Jeová ao rei e a outras famílias importantes de Judá, o que pode ter incluído a família de Daniel (Jeremias 1:17, 18; Daniel 1:3, 6).
 
 Complementar 1: Deuteronômio 6:7 diz como os pais ensinam: “você deve inculcá-las a seus filhos e falar delas sentado na sua casa, andando pela estrada, ao se deitar e ao se levantar.” O ensino acontece no dia a dia, e não só em um momento especial.
 
