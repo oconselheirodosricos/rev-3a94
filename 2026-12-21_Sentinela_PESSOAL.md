@@ -100,7 +100,7 @@ Complementar 2: Jeremias precisou de coragem. Jeová disse a ele em Jeremias 1:1
 
 Complementar 3: O parágrafo é honesto: "Não podemos afirmar que Jeremias e Daniel foram amigos." Diz só que Daniel talvez conhecesse as profecias dele. Vale repetir isso do jeito que está, sem exagerar a relação entre os dois.
 
-Pra Laurinha: Os pais ensinaram Daniel.
+Pra Laurinha: Provavelmente, os pais ensinaram Daniel.
 ```
 
 **7-8. Como os pais e outros que amam a Jeová podem ajudar os jovens a continuar leais?**
