@@ -69,7 +69,7 @@ O que aprendemos nesse trecho: a ingratidão faz mal, e a gratidão nos dá mais
 O que a pergunta quer dizer: Qual é o prejuízo de ser ingrato, pra quem é ingrato.
 O que o texto nos mostra: Pessoas ingratas geralmente veem tudo de forma negativa. A Bíblia diz: “Para o aflito, todos os dias são maus.” (Provérbios 15:15) Nem sempre controlamos os problemas, mas controlamos como reagimos. Se olhamos só pro que é ruim, todo dia parece “mau”, ou triste, porque a ingratidão nos impede de enxergar as coisas boas que temos.
 Como aplicar na nossa vida: Reagir é uma escolha, e a gratidão é uma boa reação. Que coisa boa de hoje você quase deixou passar?
-Resposta: Porque a ingratidão faz a pessoa ver as coisas de forma negativa, e isso tira a alegria dela, porque a impede de enxergar as coisas boas que ela tem.
+Resposta: Porque a ingratidão geralmente faz a pessoa ver as coisas de forma negativa, e isso tira a alegria dela, porque a impede de enxergar as coisas boas que ela tem.
 ```
 
 **5. Por que a gratidão nos ajuda a ser mais felizes?**
@@ -79,7 +79,7 @@ Resposta: Porque a ingratidão faz a pessoa ver as coisas de forma negativa, e i
 O que a pergunta quer dizer: Como agradecer muda a nossa alegria.
 O que o texto nos mostra: Provérbios 15:15 termina dizendo: “Mas quem é alegre de coração tem sempre um banquete.” Quem é alegre de coração geralmente se concentra no que é positivo, nos motivos que tem pra agradecer. Por isso, deixa de dar tanta importância aos problemas e aproveita a vida, como quem tem “sempre um banquete”.
 Como aplicar na nossa vida: Um banquete não depende de ter tudo, depende de reparar no que está na mesa. O que está na sua mesa hoje?
-Resposta: Porque quem é grato se concentra no que é positivo, nos motivos que tem pra agradecer. Assim, deixa de dar tanta importância aos problemas e aproveita mais a vida, como quem tem “sempre um banquete” (Provérbios 15:15).
+Resposta: Porque quem é grato geralmente se concentra no que é positivo, nos motivos que tem pra agradecer. Assim, deixa de dar tanta importância aos problemas e aproveita mais a vida, como quem tem “sempre um banquete” (Provérbios 15:15).
 ```
 
 **6. Por que podemos dizer que a gratidão nos ajuda a ‘não ficar ansiosos’? (Filipenses 4:6, 7)**
@@ -195,9 +195,9 @@ Resposta: Usando ao máximo nosso tempo, energia e recursos no serviço sagrado 
 
 ```
 O que a pergunta quer dizer: Quais são os motivos pra não desistir de ser grato.
-O que o texto nos mostra: Vivemos num mundo cheio de ingratidão, mas temos todos os motivos pra mostrar que somos gratos. Sabemos que a gratidão nos ajuda a ser mais felizes, diminui a ansiedade e, o mais importante, fortalece nossa amizade com Jeová. E nosso Deus também vai mostrar que é grato e nos recompensar com inúmeras bênçãos agora e para sempre (Salmo 106:1; Hebreus 11:6).
+O que o texto nos mostra: Vivemos num mundo cheio de ingratidão, mas temos todos os motivos pra mostrar que somos gratos. Sabemos que a gratidão nos ajuda a ser mais felizes, diminui a ansiedade e, o mais importante, fortalece nossa amizade com Jeová. Se fizermos isso, nosso Deus também vai mostrar que é grato e vai nos recompensar com inúmeras bênçãos agora e para sempre (Salmo 106:1; Hebreus 11:6).
 Como aplicar na nossa vida: A pergunta é pessoal, então a resposta pode ser com as suas palavras. Qual desses motivos toca mais o seu coração hoje?
-Resposta: Porque a gratidão nos ajuda a ser mais felizes, diminui a ansiedade e, o mais importante, fortalece nossa amizade com Jeová. Por isso, estamos decididos a continuar mostrando a todos, principalmente a Jeová, que somos gratos em palavras e ações, e nosso Deus vai nos recompensar com inúmeras bênçãos agora e para sempre.
+Resposta: Porque a gratidão nos ajuda a ser mais felizes, diminui a ansiedade e, o mais importante, fortalece nossa amizade com Jeová. Por isso, estamos decididos a continuar mostrando a todos, principalmente a Jeová, que somos gratos em palavras e ações. Se fizermos isso, nosso Deus também vai mostrar que é grato e vai nos recompensar com inúmeras bênçãos agora e para sempre.
 ```
 
 @RECAP COMO RESPONDERIA?
@@ -206,7 +206,7 @@ Resposta: Porque a gratidão nos ajuda a ser mais felizes, diminui a ansiedade e
 @CAMPO Sua resposta
 
 ```
-Resposta: Porque a ingratidão faz mal: ela nos leva a ver tudo de forma negativa e tira a nossa alegria (Provérbios 15:15). Já a gratidão nos ajuda a ser mais felizes, diminui a ansiedade (Filipenses 4:6, 7) e fortalece nossa amizade com Jeová, de quem vem tudo de bom que temos (Tiago 1:17).
+Resposta: Porque a ingratidão faz mal: ela geralmente nos leva a ver as coisas de forma negativa e tira a nossa alegria (Provérbios 15:15). Já a gratidão nos ajuda a ser mais felizes, diminui a ansiedade (Filipenses 4:6, 7) e fortalece nossa amizade com Jeová, de quem vem tudo de bom que temos (Tiago 1:17).
 ```
 
 **Como você pode desenvolver gratidão?**
@@ -225,13 +225,13 @@ Resposta: Por palavras: dizendo "muito obrigado", agradecendo por escrito e, aci
 
 ## Imagens
 
-@IMG 1 | https://cms-imgp.jw-cdn.org/img/p/2026601/univ/art/2026601_univ_cnt_1_lg.jpg | Conjunto de imagens: 1. Um casal jovem visitando um irmão idoso. A esposa prepara um lanche enquanto o irmão idoso mostra fotos para o marido dela. 2. Antes de dormir, o irmão idoso se ajoelha perto da cama para orar. Um cuidador o observa e há um caderno aberto em cima da cama. | A gratidão nos ajuda a ter felicidade e satisfação (Veja o parágrafo 1.)
-Comentando a imagem: são duas cenas do mesmo dia. Na primeira, um irmão idoso, de suéter vinho, mostra uma foto, com um álbum aberto no colo, a um jovem sentado perto dele, enquanto a esposa do jovem chega com uma bandeja de lanche. Na segunda, já à noite, o mesmo irmão, de pijama azul, está sentado na beira da cama com as mãos juntas pra orar, e um cuidador de uniforme, com crachá, está ao lado dele com a mão no ombro do irmão. Em cima da cama aparece um caderno aberto, e na mesinha, um relógio e uns remédios. Ligada ao parágrafo 1, a imagem mostra João vivendo o que o texto conta: recebendo visitas e cuidado, agradecendo e levando isso a Jeová na oração. A lição prática é perceber quanta gente cuida de nós ao longo do dia e agradecer a eles e a Jeová.
+@IMG 1 | https://cms-imgp.jw-cdn.org/img/p/2026601/univ/art/2026601_univ_cnt_1_lg.jpg | Conjunto de imagens: 1. Um casal jovem visitando um irmão idoso. A esposa prepara um lanche enquanto o irmão idoso mostra fotos para o marido dela. 2. Antes de dormir, o irmão idoso se ajoelha perto da cama para orar. Um cuidador o observa e há um caderno aberto em cima da cama. | A gratidão nos ajuda a ter felicidade e satisfação (Veja o parágrafo 1.) | Uma encenação mostrando o exemplo do irmão João.
+Comentando a imagem: são duas cenas, uma encenação mostrando o exemplo do irmão João. Na primeira, um casal jovem visita o irmão idoso: a esposa prepara um lanche enquanto ele mostra fotos para o marido dela. Na segunda, antes de dormir, o irmão idoso se ajoelha perto da cama para orar, um cuidador o observa, e há um caderno aberto em cima da cama. Ligada ao parágrafo 1, a imagem mostra João vivendo o que o texto conta: recebendo visitas e cuidado, agradecendo e levando isso a Jeová na oração. A lição prática é perceber quanta gente cuida de nós ao longo do dia e agradecer a eles e a Jeová.
 
-@IMG 10 | https://cms-imgp.jw-cdn.org/img/p/2026601/univ/art/2026601_univ_cnt_2_lg.jpg | Enquanto está sentada lendo a Bíblia, uma irmã pausa e olha para uma foto de suas amigas. | Preste atenção todos os dias nas bênçãos que está recebendo (Veja os parágrafos 9-10.)
-Comentando a imagem: uma irmã está sentada à mesa, com a Bíblia aberta, e pausa a leitura pra olhar uma foto de três amigas abraçadas, que ela segura na mão. No espelho à frente dela aparece o rosto dela, sério e pensativo, e há um bilhete colado nele. Pela janela se vê um dia chuvoso, e na mesa há um cartão com um coração e um caderno. A nota "c" do artigo diz: "Num dia triste, uma irmã para e pensa nas bênçãos que tem, como textos bíblicos que a consolam." Ligada aos parágrafos 9-10, a imagem mostra que as bênçãos podem ser notadas até num dia cinzento: um texto que consola e amigas que Jeová colocou na vida dela. A lição prática é escolher um momento do dia e parar, como ela fez, pra notar uma bênção de cada vez.
+@IMG 10 | https://cms-imgp.jw-cdn.org/img/p/2026601/univ/art/2026601_univ_cnt_2_lg.jpg | Enquanto está sentada lendo a Bíblia, uma irmã pausa e olha para uma foto de suas amigas. | Preste atenção todos os dias nas bênçãos que está recebendo (Veja os parágrafos 9-10.) | Num dia triste, uma irmã para e pensa nas bênçãos que tem, como textos bíblicos que a consolam.
+Comentando a imagem: enquanto está sentada lendo a Bíblia, uma irmã pausa e olha para uma foto de suas amigas. A nota "c" do artigo diz: "Num dia triste, uma irmã para e pensa nas bênçãos que tem, como textos bíblicos que a consolam." Ligada aos parágrafos 9-10, a imagem mostra que as bênçãos podem ser notadas até num dia triste: um texto que consola e as amigas dela. A lição prática é escolher um momento do dia e parar, como ela fez, pra notar uma bênção de cada vez.
 
 @IMG 14 | https://cms-imgp.jw-cdn.org/img/p/2026601/univ/art/2026601_univ_cnt_3_lg.jpg | Conjunto de imagens: A irmã da imagem anterior expressando sua gratidão. 1. Ela conversa com dois irmãos que estão fazendo uma visita de encorajamento para ela. 2. Ela dá biscoitos e um cartão para a esposa de um dos irmãos que fizeram a visita para ela. | Como você pode mostrar sua gratidão pelo que outros fazem por você? (Veja o parágrafo 14.)
-Comentando a imagem: é a mesma irmã da imagem anterior. Na primeira cena, em casa, ela conversa animada com dois irmãos que a visitam: um deles, de gravata, segura um livro aberto, e na mesinha há um bule e biscoitos. Na segunda, no salão, ela entrega um saquinho de biscoitos e um cartão à esposa de um dos irmãos, que está ao lado do marido, e as duas sorriem. Ligada ao parágrafo 14, a imagem mostra gratidão em palavras, quando ela conversa e agradece a visita, e em ações, quando ela leva um presente e um cartão à esposa do irmão. A lição prática é lembrar também da esposa do ancião, como o parágrafo sugere, e escolher um jeito simples de agradecer: uma conversa, um cartão ou uma lembrança.
+Comentando a imagem: é a irmã da imagem anterior expressando sua gratidão. Na primeira cena, ela conversa com dois irmãos que estão fazendo uma visita de encorajamento para ela. Na segunda, ela dá biscoitos e um cartão para a esposa de um dos irmãos que fizeram a visita. Ligada ao parágrafo 14, a imagem mostra gratidão em palavras, quando ela conversa e agradece a visita, e em ações, quando ela dá biscoitos e um cartão à esposa do irmão. A lição prática é lembrar também da esposa do ancião, como o parágrafo sugere, e escolher um jeito simples de agradecer: uma conversa, um cartão ou uma lembrança.
 
 @CANTICO 139 | Imagine a si mesmo no Paraíso

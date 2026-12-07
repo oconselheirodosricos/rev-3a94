@@ -201,7 +201,7 @@ Complementar 1: Daniel primeiro se aproximou do rei "com muito respeito" e pediu
 
 Complementar 2: Daniel 2:19 mostra a reação dele depois da resposta: “Então o segredo foi revelado a Daniel numa visão, à noite. Por isso, Daniel louvou ao Deus do céu.” Quando Jeová responde, o certo é agradecer.
 
-Complementar 3: Repare na imagem que acompanha o parágrafo: três imagens menores mostram Sadraque, Mesaque e Abednego, cada um em particular fazendo uma oração. Os amigos de Daniel oraram pelo mesmo pedido, cada um do seu lugar.
+Complementar 3: Repare na imagem que acompanha o parágrafo: três imagens menores mostram Sadraque, Mesaque e Abednego, cada um em particular fazendo uma oração. Os amigos de Daniel oraram pelo mesmo pedido.
 
 Pra Laurinha: Oraram a Jeová.
 ```

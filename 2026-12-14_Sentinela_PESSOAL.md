@@ -128,7 +128,7 @@ Complementar 1: Em Apocalipse 14:6, o anjo “tinha boas novas eternas para decl
 
 Complementar 2: Jesus fala “todos os dias”. Isso inclui o dia em que ninguém atende a porta e aquele em que a gente está cansado. A ajuda dele não depende de como a pregação deu certo ou não.
 
-Pra Laurinha: Pregar ajuda Jeová a juntar gente.
+Pra Laurinha: Pregando, trabalhamos junto com Jeová.
 ```
 
 ## NOSSA UNIÃO É UM MILAGRE
@@ -263,7 +263,7 @@ Complementar 1: 2 Pedro 3:13 diz qual é uma dessas promessas: “Mas há novos 
 
 Complementar 2: Decidir é diferente de desejar. Dá pra escolher uma ação pequena e específica pra esta semana, uma para o aumento (pregar), uma para a união (perdoar) e uma para o amor (agradecer), e anotar.
 
-Pra Laurinha: Quero ajudar Jeová.
+Pra Laurinha: Quero colaborar com Jeová.
 ```
 
 @RECAP COMO PODEMOS COLABORAR COM JEOVÁ NA REALIZAÇÃO DOS SEGUINTES MILAGRES:

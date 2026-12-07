@@ -142,7 +142,7 @@ Resposta: Em Isaías 30:15, a Bíblia diz: “Sua força estará em permanecerem
 
 Complementar 1: Provérbios 3:5 diz: “Confie em Jeová de todo o seu coração.” O parágrafo começa lembrando que o texto do dia nos ajuda a ‘confiar em Jeová’, e Isaías 30:15 põe isso em prática: a força vem da calma e da confiança nele.
 
-Complementar 2: O versículo completo começa assim: “Se voltarem a mim e ficarem tranquilos, vocês serão salvos.” A palavra de Jeová não pedia que os irmãos fingissem calma, mas que se voltassem a ele.
+Complementar 2: O versículo completo começa assim: “Se voltarem a mim e ficarem tranquilos, vocês serão salvos.” A palavra de Jeová não pedia uma calma fingida, pedia que o povo se voltasse a ele.
 
 Complementar 3: Svitlana ficou pensando no texto durante a guerra. Isso liga com uma sugestão do parágrafo 13: resumir a ideia principal do texto em poucas palavras para ficar pensando durante o dia. Um versículo lido de manhã pode acompanhar a gente até a noite.
 
@@ -159,7 +159,7 @@ Complementar 1: Josué 1:8 diz: “Este livro da Lei deve estar sempre em seus l
 
 Complementar 2: Josué 1:9 diz: “Não lhe ordenei que seja corajoso e forte? Não fique apavorado nem tenha medo, pois Jeová, seu Deus, estará com você aonde quer que você for.” A coragem tem uma razão: Jeová está junto.
 
-Complementar 3: A imagem do parágrafo 10 mostra Josué lendo o livro da Lei e, ao lado, uma família considerando o texto diário. A mensagem visual é que a mesma leitura que fortaleceu Josué fortalece a nossa família hoje.
+Complementar 3: A imagem do parágrafo 10 mostra Josué lendo o livro da Lei e uma família considerando o texto diário. A mensagem visual é que a mesma leitura que fortaleceu Josué fortalece a nossa família hoje.
 
 Pra Laurinha: Ler a Bíblia dá coragem.
 ```
@@ -191,7 +191,7 @@ Complementar 2: Note que o parágrafo diz “futuras designações”. A prepara
 
 Complementar 3: Salmo 119:105 diz: “Tua palavra é lâmpada para o meu pé, E luz para o meu caminho.” Cada texto diário ilumina um pedaço do caminho, inclusive o caminho para serviços que ainda não conhecemos.
 
-Pra Laurinha: Jeová precisa de ajudantes.
+Pra Laurinha: A organização precisa de ajudantes.
 ```
 
 ## DICAS DE COMO CONSIDERAR O TEXTO DIÁRIO
@@ -318,7 +318,7 @@ Resposta: Cada um pode falar da que mais gostou. Uma sugestão do estudo é esco
 ## Imagens
 
 @IMG 10 | https://cms-imgp.jw-cdn.org/img/p/2026605/univ/art/2026605_univ_cnt_1_lg.jpg | Conjunto de imagens: Servos de Jeová sendo fortalecidos por ler as Escrituras todos os dias. 1. Josué lendo o livro da Lei. 2. Uma família considerando o texto diário enquanto toma café da manhã, antes de ir para o trabalho e para a escola. | Ler a Bíblia todos os dias aumenta nossa coragem (Veja o parágrafo 10.)
-Comentando a imagem: são duas cenas lado a lado. Na primeira, Josué lê o livro da Lei. Na segunda, uma família considera o texto diário à mesa do café da manhã, antes de ir para o trabalho e para a escola. Ligada ao parágrafo 10, a imagem mostra que a coragem de Josué e a de uma família hoje vêm do mesmo hábito: ler a Palavra de Deus todos os dias. A lição prática é que um momento curto de leitura, mesmo no meio da correria da manhã, fortalece a gente para o dia. Dá pra perguntar: qual momento do meu dia pode ser o meu café com a Palavra de Deus?
+Comentando a imagem: são duas cenas. Na primeira, Josué lê o livro da Lei. Na segunda, uma família considera o texto diário enquanto toma café da manhã, antes de ir para o trabalho e para a escola. Ligada ao parágrafo 10, a imagem mostra que a coragem de Josué e a de uma família hoje vêm do mesmo hábito: ler a Palavra de Deus todos os dias. A lição prática é que um momento curto de leitura, mesmo no meio da correria da manhã, fortalece a gente para o dia. Dá pra perguntar: qual momento do meu dia pode ser o meu café com a Palavra de Deus?
 
 @IMG 18 | https://cms-imgp.jw-cdn.org/img/p/2026605/univ/art/2026605_univ_cnt_2_lg.jpg | Conjunto de imagens: Evitando distrações durante a leitura do texto diário. 1. Uma irmã lendo a versão impressa do livreto “Examine as Escrituras Diariamente” enquanto seu celular está longe e virado pra baixo. 2. Um celular sendo colocado no modo silencioso. | O que vai ajudar você a não se distrair quando estiver lendo o texto diário? (Veja o parágrafo 18.)
 Comentando a imagem: são duas cenas sobre como evitar distrações. Na primeira, uma irmã lê a versão impressa do livreto Examine as Escrituras Diariamente, com o celular longe e virado pra baixo. Na segunda, um celular é colocado no modo silencioso. Ligada ao parágrafo 18, a imagem responde à pergunta da legenda com dois passos simples: afastar o aparelho ou silenciá-lo antes de começar a ler. A lição prática é que proteger o tempo da leitura é uma escolha que a gente faz antes de abrir o livreto, e não durante.
